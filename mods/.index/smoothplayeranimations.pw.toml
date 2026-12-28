@@ -1,0 +1,19 @@
+filename = 'SmoothPlayerAnimations_Neoforge_1.21.1_2.1.0.jar'
+name = 'SmoothPlayerAnimations'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.1.0+1.21.1'
+
+[download]
+hash = '3b55a50653caaaf6a273b8e541874a21196f711a4d9e920f417e494db46fc3a26a8d65c2cd1b0c53b3e229ba7df3b04625f6cfa315409e3ca3050529cab12805'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ZdlGpqTS/versions/u3HjgZ4E/SmoothPlayerAnimations_Neoforge_1.21.1_2.1.0.jar'
+
+[update.modrinth]
+mod-id = 'ZdlGpqTS'
+version = 'u3HjgZ4E'

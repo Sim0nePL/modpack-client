@@ -1,0 +1,19 @@
+filename = 'sub_expansion-1.1.1-NeoForge-1.21.1.jar'
+name = 'Subterranean Expansion | Cave Update'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.1'
+
+[download]
+hash = 'eff5bd2b520a6a0a7e3b006e075319e4259954f6b2505556b9da1068b1015387626b726ccc390e9796bc2ad1f3de23a05fe8f75874325805dfe8c0a9134c5603'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8eTiXwZJ/versions/yBdsj2r6/sub_expansion-1.1.1-NeoForge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = '8eTiXwZJ'
+version = 'yBdsj2r6'

@@ -1,0 +1,26 @@
+filename = 'BiomesOPlenty-neoforge-1.21.1-21.1.0.15.jar'
+name = "Biomes O' Plenty"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '21.1.0.15'
+
+[download]
+hash = '50ec460801be7f0eed563a4a858e034dc7f92fea8c4de3cf78c910163efb225c8904c607241f11b119c0fd6f4968e891fa95a650335cc850a6566d80add7c66e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/HXF82T3G/versions/JNZAHK4D/BiomesOPlenty-neoforge-1.21.1-21.1.0.15.jar'
+
+[update.modrinth]
+mod-id = 'HXF82T3G'
+version = 'JNZAHK4D'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'kkmrDlKT'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 's3dmwKy5'
+type = 'REQUIRED'

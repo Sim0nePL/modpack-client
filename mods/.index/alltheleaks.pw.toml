@@ -1,0 +1,19 @@
+filename = 'alltheleaks-2.0.0-1.21.1-neoforge.jar'
+name = 'All The Leaks'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'alltheleaks-2.0.0+1.21.1-neoforge.jar'
+
+[download]
+hash = '1f4b2a957a63b04791c238734a6bdaa714d79251'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10671851
+project-id = 1091339
