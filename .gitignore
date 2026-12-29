@@ -2,3 +2,9 @@ icon.png
 options.txt
 usercache.json
 usernamecache.json
+
+config/sodium-extra-options.json
+config/sodium-extra.properties
+config/sodium-fingerprint.json
+config/sodium-mixins.properties
+config/sodium-options.json
