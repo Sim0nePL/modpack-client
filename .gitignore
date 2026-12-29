@@ -1,7 +1,10 @@
+libraries/
+versions/
 icon.png
 options.txt
 usercache.json
 usernamecache.json
+launcher_profiles.json
 
 config/sodium-extra-options.json
 config/sodium-extra.properties
